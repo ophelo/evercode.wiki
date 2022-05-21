@@ -26,9 +26,9 @@ Inoltre viene fatto utilizzo di branch a evenienza per lo sviluppo di feature sp
 <div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-b61d010c-7fff-98bb-7310-33ae6f7a88c6">
 
 ID | NAME | USER STORY | HOW TO DEMO | IMPORTANCE | ESTIMATE
-:--- | :---: | :---: | :---: | :---: | ---:
-1 | Login | Come utente registrato voglio accedere al mio account |   | 4 |  
-2 | Ricerca Utenti | come utente voglio cercare un altro utente |   | 11 |  
+:--- | :---: | :---: | :---: | :---: | ---: |
+1 | Login | Come utente registrato voglio accedere al mio account |  | 4 |  
+2 | Ricerca Utenti | come utente voglio cercare un altro utente |  | 11 |  
 3 | Visualizzazione utente | Come utente voglio visualizzare le informazioni relative al profilo scelto |   | 13 |  
 4 | Ricerca Progetto | Come utente voglio cercare dei progetti, in base a linguaggio, nome o autore |   | 10 |  
 5 | Visualizzazione progetto | Come utente voglio visualizzare le informazioni relative al progetto scelto |   | 12 |  
