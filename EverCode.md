@@ -26,12 +26,13 @@ Inoltre viene fatto utilizzo di branch a evenienza per lo sviluppo di feature sp
 |      ID     | Name        |  User Story   | How To Demo |  Importance  | Estimate |
 | :---        |    :----:   |     :---:     |   :----:    |     :---:    |    ---:  |
 |   1         | Login | Come utente registrato voglio accedere al mio account |  |  |
-|   2         | Ricerca Utenti |  |  |  |
-|   3         | Visualizzazione Utente |  |  |  |
-|   4         | Ricerca Progetto |  |  |  |
-|   5         | Visualizzazione Progetto |  |  |  |
-|   6         | Scrittura Codice |  |  |  |
-|   7         | Registrazione Utente |  |  |  |
+|   2         | Ricerca Utenti | Come utente voglio cercare un altro utente |  |  |
+|   3         | Visualizzazione Utente | Come utente voglio visualizzare le informazioni relative al profilo scelto |  |  |
+|   4         | Ricerca Progetto | Come utente voglio cercare dei progetti, in base a linguaggio, nome o autore |  |  |
+|   5         | Visualizzazione Progetto | Come utente voglio visualizzare le informazioni relative al progetto scelto  |  |  |
+|   6         | Scrittura Codice | Come utente voglio scrivere codice su un progetto |  |  |
+|   7         | Registrazione Utente | come utente voglio creare un account con le mie informazioni per accedere a maggiori funzionalità
+ |  |  |
 |   8         | Modifica Profilo Utente |  |  |  |
 |   9         | Creazione Progetto | | | |
 |  10         | Modifica Progetto | | | |
