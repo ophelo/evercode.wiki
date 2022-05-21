@@ -23,37 +23,40 @@ Qualsiasi cosa che raggiunge la branch main deve poter essere deployable, quindi
 Inoltre viene fatto utilizzo di branch a evenienza per lo sviluppo di feature specifiche o hotfix.Queste sono un buon modo per isolare lo sviluppo e per testare varie soluzioni anche in parallelo tra utenti. 
 
 ## Product Backlog: 
-|      ID     | Name        |  User Story   | How To Demo |  Importance  | Estimate |
-| :---        |    :----:   |     :---:     |   :----:    |     :---:    |    ---:  |
-|   1         | Login | Come utente registrato voglio accedere al mio account |  |  |
-|   2         | Ricerca Utenti | Come utente voglio cercare un altro utente |  |  |
-|   3         | Visualizzazione Utente | Come utente voglio visualizzare le informazioni relative al profilo scelto |  |  |
-|   4         | Ricerca Progetto | Come utente voglio cercare dei progetti, in base a linguaggio, nome o autore |  |  |
-|   5         | Visualizzazione Progetto | Come utente voglio visualizzare le informazioni relative al progetto scelto  |  |  |
-|   6         | Scrittura Codice | Come utente voglio scrivere codice su un progetto |  |  |
-|   7         | Registrazione Utente | come utente voglio creare un account con le mie informazioni per accedere a maggiori funzionalità
- |  |  |
-|   8         | Modifica Profilo Utente |  |  |  |
-|   9         | Creazione Progetto | | | |
-|  10         | Modifica Progetto | | | |
-|  11         | Compilazione/Esecuzione | | | |
-|  12         | Feed con Preview Progetti| | | |
-|  13         | Progetto Collaborativo | | | |
-|  14         | Logout | | | |
-|  15         | Reaction  Progetti | | | |
-|  16         | Commento Progetti | | | |
-|  17         | Richiedere Amicizia | | | |
-|  18         | Accettare Amicizia | | | |
-|  19         | Eliminare Amicizia | | | |
-|  20         | Eliminare Progetti | | | |
-|  21         | Non Collaborare | | | |
-|  22         | Preview Progetti Amici | | | |
-|  23         | Salvare Progetto | | | |
-|  24         | Copia Progetto | | | |
-|  25         | Link Progetto | | | |
-|  26         | Stato Amici | | | |
-|  27         | Lista Amici  | | | |
-|  28         | Lista Progetti | | | |
+<div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-b61d010c-7fff-98bb-7310-33ae6f7a88c6">
+
+ID | NAME | USER STORY | HOW TO DEMO | IMPORTANCE | ESTIMATE
+:--- | :---: | :---: | :---: | :---: | ---:
+1 | Login | Come utente registrato voglio accedere al mio account |   | 4 |  
+2 | Ricerca Utenti | come utente voglio cercare un altro utente |   | 11 |  
+3 | Visualizzazione utente | Come utente voglio visualizzare le informazioni relative al profilo scelto |   | 13 |  
+4 | Ricerca Progetto | Come utente voglio cercare dei progetti, in base a linguaggio, nome o autore |   | 10 |  
+5 | Visualizzazione progetto | Come utente voglio visualizzare le informazioni relative al progetto scelto |   | 12 |  
+6 | Scrittura codice | Come utente voglio scrivere codice su un progetto |   | 1 |  
+7 | Registrazione utente | Come utente voglio creare un account con le mie informazioni per accedere a maggiori funzionalità |   | 3 |  
+8 | Modifica Profilo utente | come utente registrato voglio modificare le informazioni relative al mio profilo |   | 14 |  
+9 | Creazione progetto | Come utente voglio creare un progetto |   | 5 |  
+10 | Modifica progetto | Come utente registrato voglio modificare le informazioni di un progetto personale |   | 7 |  
+11 | Compilazione ed esecuzione del codice | Come utente voglio compilare e veder eseguire il codice presente in un progetto |   | 2 |  
+12 | Feed Preview progetti | Come utente registrato voglio avere nella mia homepage una lista di progetti consigliati ottenuta grazie ai miei gusti |   | 24 |  
+13 | Progetto collaborativo | Come utente registrato voglio avere accesso ad un progetto di amici e modificare le informazioni in collaborazione con altri utenti |   | 27 |  
+14 | Logout | Come utente registrato voglio sloggarmi dall’account ed eliminare le credenziali salvate sul browser |   | 15 |  
+15 | Reaction Progetti | Come utente registrato voglio poter mettere un “UP-VOTE” o ”DOWN-VOTE” ai progetti pubblici che visualizzo |   | 16 |  
+16 | Commento Progetti | Come utente registrato voglio poter lasciare un commento ai progetti pubblici che visualizzo |   | 17 |  
+17 | Richiedere Amicizia | Come utente registrato voglio poter chiedere l’amicizia ad altri utenti registrati |   | 20 |  
+18 | Accettare Amicizia | Come utente registrato voglio poter accettare/rifiutare le richieste di amicizia che mi arrivano |   | 21 |  
+19 | Eliminare Amicizia | Come utente registrato voglio eliminare dalla lista amici un utente |   | 22 |  
+20 | Eliminare Progetto | Come utente registrato voglio poter eliminare un progetto che ho creato |   | 19 |  
+21 | Non Collaborare | Come utente registrato voglio poter decidere di non partecipare piu’ a un progetto collaborativo |   | 28 |  
+22 | Preview Progetti Amici | Come utente registrato voglio avere una sezione in cui visualizzare gli ultimi progetti pubblici dei miei amici |   | 25 |  
+23 | Salvare Progetto | Come utente registrato voglio poter salvare il progetto salvato |   | 6 |  
+24 | Copia Progetto | Come utente registrato voglio poter copiare un progetto pubblico che sto visualizzando |   | 18 |  
+25 | Link Progetto | Come utente voglio poter avere un link per poter condividere i progetti |   | 23 |  
+26 | Stato Amici | Come utente registrato voglio vedere se i miei amici sono online oppure offline |   | 26 |  
+27 | Lista Amici | Come utente registrato voglio avere una sezione con una lista dei miei amici |   | 9 |  
+28 | Lista Progetti | Come utente registrato voglio avere una lista dei miei progetti |   | 8 |  
+
+</div>
 
 
 ## Definizione di Done:
