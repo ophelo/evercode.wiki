@@ -23,7 +23,37 @@ Qualsiasi cosa che raggiunge la branch main deve poter essere deployable, quindi
 Inoltre viene fatto utilizzo di branch a evenienza per lo sviluppo di feature specifiche o hotfix.Queste sono un buon modo per isolare lo sviluppo e per testare varie soluzioni anche in parallelo tra utenti. 
 
 ## Product Backlog: 
-MILESTONE 4 estesa (tabella user stories da aggiungere)
+|      ID     | Name        |  User Story   | How To Demo |  Importance  | Estimate |
+| :---        |    :----:   |     :---:     |   :----:    |     :---:    |    ---:  |
+|   1         |        |               |
+|   2         |        |               |
+|   3         |
+|   4         |
+|   5         |
+|   6         |
+|   7         |
+|   8         |
+|   9         |
+|  10         |
+|  11         |
+|  12         |
+|  13         |
+|  14         |
+|  15         |
+|  16         |
+|  17         |
+|  18         |
+|  19         |
+|  20         |
+|  21         |
+|  22         |
+|  23         |
+|  24         |
+|  25         |
+|  26         |
+|  27         |
+|  28         |
+
 
 ## Definizione di Done:
 Il nostro team ha deciso questi parametri per definire se una feature è considerata pronta:
