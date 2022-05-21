@@ -4,6 +4,11 @@
 - **Edoardo Cisco** ciscoedoardo@gmail.com [EdoardoCisco](https://github.com/EdoardoCisco)
 - **Mattia Dalla Costa** mattia.dallacosta@studenti.unitn.it [MattiaDallaCosta](https://github.com/MattiaDallaCosta)
 
+## Links:  
+**Github**:  [EverCode](https://github.com/ophelo/evercode)
+**Apiary**:  **[Apiary](https://app.apiary.io/evercode/editor)**
+**Heroku**:  
+
 ## Organizzazione repository: 
 Per questo progetto abbiamo deciso che creare un'organizzazione su github era la scelta migliore per la condivisione del progetto. Abbiamo deciso di creare due repository separate, una per il frontend e una per il backend. Inoltre per unificare il progetto abbiamo creato una terza repository al cui interno sono presenti link alle altre due sopracitate.
 Inoltre la wiki con le informazioni sui partecipanti e sugli sprint può essere trovata nella repo principale.
