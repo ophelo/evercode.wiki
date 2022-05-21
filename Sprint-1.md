@@ -5,4 +5,4 @@ Queste feature costituiscono lo scheletro delle funzioni principali della web ap
 - Abbiamo deciso che ci concentremo sulle prime sette task in ordine di importanza  del product backlog, che costituiscono uno scheletro delle principali funzionalità del sito;
 - C'è stato un consenso completo sul product backlog proposto e della stack di tecnologie che verranno utilizzate;
 - Le principali problematiche che abbiamo rilevato sono l'utilizzo di nuove tecnologie con cui dovremmo prendere familiarità inoltre abbiamo paura di non rimanere fedeli alla strategia di commit e branching per il primo sprint.
-- Il tempo per ogni task è segnato nel  [[ Product Backlog | Product Backlog ]] 
+- Il tempo per ogni task è segnato nel  [[ EverCode | Product Backlog ]] 
