@@ -26,13 +26,13 @@ Inoltre viene fatto utilizzo di branch a evenienza per lo sviluppo di feature sp
 <div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-b61d010c-7fff-98bb-7310-33ae6f7a88c6">
 
 ID | NAME | USER STORY | HOW TO DEMO | IMPORTANCE | ESTIMATE
-:--- | :---: | :---: | :---: | :---: | ---: |
+:--- | :---: | :---: | :---: | :---: | :---: |
 1 | Login | Come utente registrato voglio accedere al mio account |  | 4 | 8
 2 | Ricerca Utenti | come utente voglio cercare un altro utente |  | 11 |  
 3 | Visualizzazione utente | Come utente voglio visualizzare le informazioni relative al profilo scelto |   | 13 |  
 4 | Ricerca Progetto | Come utente voglio cercare dei progetti, in base a linguaggio, nome o autore |   | 10 |  
 5 | Visualizzazione progetto | Come utente voglio visualizzare le informazioni relative al progetto scelto |   | 12 |  
-6 | Scrittura codice | Come utente voglio scrivere codice su un progetto |   | 1 |  
+6 | Scrittura codice | Come utente voglio scrivere codice su un progetto |   | 1 |  5
 7 | Registrazione utente | Come utente voglio creare un account con le mie informazioni per accedere a maggiori funzionalità |   | 3 | 7
 8 | Modifica Profilo utente | come utente registrato voglio modificare le informazioni relative al mio profilo |   | 14 | 
 9 | Creazione progetto | Come utente voglio creare un progetto |   | 5 |  5
@@ -49,7 +49,7 @@ ID | NAME | USER STORY | HOW TO DEMO | IMPORTANCE | ESTIMATE
 20 | Eliminare Progetto | Come utente registrato voglio poter eliminare un progetto che ho creato |   | 19 |  
 21 | Non Collaborare | Come utente registrato voglio poter decidere di non partecipare piu’ a un progetto collaborativo |   | 28 |  
 22 | Preview Progetti Amici | Come utente registrato voglio avere una sezione in cui visualizzare gli ultimi progetti pubblici dei miei amici |   | 25 |  
-23 | Salvare Progetto | Come utente registrato voglio poter salvare il progetto salvato |   | 6 |  
+23 | Salvare Progetto | Come utente registrato voglio poter salvare il progetto salvato |   | 6 |  5
 24 | Copia Progetto | Come utente registrato voglio poter copiare un progetto pubblico che sto visualizzando |   | 18 |  
 25 | Link Progetto | Come utente voglio poter avere un link per poter condividere i progetti |   | 23 |  
 26 | Stato Amici | Come utente registrato voglio vedere se i miei amici sono online oppure offline |   | 26 |  
@@ -57,7 +57,7 @@ ID | NAME | USER STORY | HOW TO DEMO | IMPORTANCE | ESTIMATE
 28 | Lista Progetti | Come utente registrato voglio avere una lista dei miei progetti |   | 8 |  
 
 </div>
-
+**Total_Velocity = 40**
 
 ## Definizione di Done:
 Il nostro team ha deciso questi parametri per definire se una feature è considerata pronta:
