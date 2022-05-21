@@ -1,1 +1,1 @@
-Welcome to the evercode wiki!
+[[EverCode|EverCode]]
