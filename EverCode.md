@@ -25,14 +25,14 @@ Inoltre viene fatto utilizzo di branch a evenienza per lo sviluppo di feature sp
 ## Product Backlog: 
 |      ID     | Name        |  User Story   | How To Demo |  Importance  | Estimate |
 | :---        |    :----:   |     :---:     |   :----:    |     :---:    |    ---:  |
-|   1         | Login | | | |
-|   2         | Ricerca Utenti |  | | |
-|   3         | Visualizzazione Utente | | | |
-|   4         | Ricerca Progetto | | | |
-|   5         | Visualizzazione Progetto | | | |
-|   6         | Scrittura Codice | | | |
-|   7         | Registrazione Utente | | | |
-|   8         | Modifica Profilo Utente | | | |
+|   1         | Login | Come utente registrato voglio accedere al mio account |  |  |
+|   2         | Ricerca Utenti |  |  |  |
+|   3         | Visualizzazione Utente |  |  |  |
+|   4         | Ricerca Progetto |  |  |  |
+|   5         | Visualizzazione Progetto |  |  |  |
+|   6         | Scrittura Codice |  |  |  |
+|   7         | Registrazione Utente |  |  |  |
+|   8         | Modifica Profilo Utente |  |  |  |
 |   9         | Creazione Progetto | | | |
 |  10         | Modifica Progetto | | | |
 |  11         | Compilazione/Esecuzione | | | |
