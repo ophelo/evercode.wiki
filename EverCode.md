@@ -5,9 +5,12 @@
 - **Mattia Dalla Costa** mattia.dallacosta@studenti.unitn.it [MattiaDallaCosta](https://github.com/MattiaDallaCosta)
 
 ## Links:  
-**[GitHub](https://github.com/ophelo/evercode)** <br/>
-**[Apiary](https://app.apiary.io/evercode/editor)** <br/>
-**[Heroku]()** <br/>
+- **[GitHub](https://github.com/ophelo/evercode)** 
+- **[Apiary](https://app.apiary.io/evercode/editor)**
+- **[Heroku]()**
+
+## Project Idea:
+EverCode è un sito per scrivere,compilare e condividere codice tra utenti.
 
 ## Organizzazione repository: 
 Per questo progetto abbiamo deciso che creare un'organizzazione su github era la scelta migliore per la condivisione del progetto. Abbiamo deciso di creare due repository separate, una per il frontend e una per il backend. Inoltre per unificare il progetto abbiamo creato una terza repository al cui interno sono presenti link alle altre due sopracitate.
