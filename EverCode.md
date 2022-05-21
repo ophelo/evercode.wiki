@@ -36,23 +36,23 @@ Inoltre viene fatto utilizzo di branch a evenienza per lo sviluppo di feature sp
 |   9         | Creazione Progetto | | | |
 |  10         | Modifica Progetto | | | |
 |  11         | Compilazione/Esecuzione | | | |
-|  12         | | | | |
-|  13         | | | | |
-|  14         | | | | |
-|  15         | | | | |
-|  16         | | | | |
-|  17         | | | | |
-|  18         | | | | |
-|  19         | | | | |
-|  20         | | | | |
-|  21         | | | | |
-|  22         | | | | |
-|  23         | | | | |
-|  24         | | | | |
-|  25         | | | | |
-|  26         | | | | |
-|  27         | | | | |
-|  28         | | | | |
+|  12         | Feed con Preview Progetti| | | |
+|  13         | Progetto Collaborativo | | | |
+|  14         | Logout | | | |
+|  15         | Reaction  Progetti | | | |
+|  16         | Commento Progetti | | | |
+|  17         | Richiedere Amicizia | | | |
+|  18         | Accettare Amicizia | | | |
+|  19         | Eliminare Amicizia | | | |
+|  20         | Eliminare Progetti | | | |
+|  21         | Non Collaborare | | | |
+|  22         | Preview Progetti Amici | | | |
+|  23         | Salvare Progetto | | | |
+|  24         | Copia Progetto | | | |
+|  25         | Link Progetto | | | |
+|  26         | Stato Amici | | | |
+|  27         | Lista Amici  | | | |
+|  28         | Lista Progetti | | | |
 
 
 ## Definizione di Done:
