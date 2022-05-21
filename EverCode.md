@@ -27,17 +27,17 @@ Inoltre viene fatto utilizzo di branch a evenienza per lo sviluppo di feature sp
 
 ID | NAME | USER STORY | HOW TO DEMO | IMPORTANCE | ESTIMATE
 :--- | :---: | :---: | :---: | :---: | ---: |
-1 | Login | Come utente registrato voglio accedere al mio account |  | 4 |  
+1 | Login | Come utente registrato voglio accedere al mio account |  | 4 | 8
 2 | Ricerca Utenti | come utente voglio cercare un altro utente |  | 11 |  
 3 | Visualizzazione utente | Come utente voglio visualizzare le informazioni relative al profilo scelto |   | 13 |  
 4 | Ricerca Progetto | Come utente voglio cercare dei progetti, in base a linguaggio, nome o autore |   | 10 |  
 5 | Visualizzazione progetto | Come utente voglio visualizzare le informazioni relative al progetto scelto |   | 12 |  
 6 | Scrittura codice | Come utente voglio scrivere codice su un progetto |   | 1 |  
-7 | Registrazione utente | Come utente voglio creare un account con le mie informazioni per accedere a maggiori funzionalità |   | 3 |  
-8 | Modifica Profilo utente | come utente registrato voglio modificare le informazioni relative al mio profilo |   | 14 |  
-9 | Creazione progetto | Come utente voglio creare un progetto |   | 5 |  
-10 | Modifica progetto | Come utente registrato voglio modificare le informazioni di un progetto personale |   | 7 |  
-11 | Compilazione ed esecuzione del codice | Come utente voglio compilare e veder eseguire il codice presente in un progetto |   | 2 |  
+7 | Registrazione utente | Come utente voglio creare un account con le mie informazioni per accedere a maggiori funzionalità |   | 3 | 7
+8 | Modifica Profilo utente | come utente registrato voglio modificare le informazioni relative al mio profilo |   | 14 | 
+9 | Creazione progetto | Come utente voglio creare un progetto |   | 5 |  5
+10 | Modifica progetto | Come utente registrato voglio modificare le informazioni di un progetto personale |   | 7 |  3
+11 | Compilazione ed esecuzione del codice | Come utente voglio compilare e veder eseguire il codice presente in un progetto |   | 2 | 7
 12 | Feed Preview progetti | Come utente registrato voglio avere nella mia homepage una lista di progetti consigliati ottenuta grazie ai miei gusti |   | 24 |  
 13 | Progetto collaborativo | Come utente registrato voglio avere accesso ad un progetto di amici e modificare le informazioni in collaborazione con altri utenti |   | 27 |  
 14 | Logout | Come utente registrato voglio sloggarmi dall’account ed eliminare le credenziali salvate sul browser |   | 15 |  
