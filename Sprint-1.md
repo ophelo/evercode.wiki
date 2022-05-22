@@ -8,6 +8,19 @@ Queste feature costituiscono lo scheletro delle funzioni principali della web ap
 - Il tempo stimato per ogni task è segnato nel  [[ Product Backlog | EverCode ]].
 - Le capacità del Team sono di diversi livelli, Davide ha già esperienza mentre Mattia e Edoardo non hanno mai usato Node. Nemmeno Andrea ha mai utilizzato node ma aveva conoscenze di base di React per il frontend.
 ## Test Cases:
+<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+
+Number | Description | Test case data | preconditions | Dependencies | Expected result | Actual result | Notes
+:--- | :---: | :---: | :---: | :---: | :---: | :---: | ---:
+  |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |  
+
+
 ## Sprint Review:
 ## Product Backlog Refinement:
 ## Sprint Retrospective:
