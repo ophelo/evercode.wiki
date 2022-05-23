@@ -20,5 +20,15 @@ Number | Description | Test case data | preconditions | Dependencies | Expected 
 
 
 ## Sprint Review:
+
+
 ## Product Backlog Refinement:
+- come user voglio aggiungere flag di compilazione al mio progetto 
+- come user voglio poter creare multipli file all'interno di un progetto 
+- come user voglio poter modificare più file di uno stesso progetto 
 ## Sprint Retrospective:
+- abbiamo sottostimato la velocità e complessita della integrazione di auth0 all'interno del progetto. 
+- il frontend non è stato svillupato seguendo gli sviluppi del back, le standup non hanno garantito abbastanza comunicazione tra i due team e lo shippable ne ha risentito.
+- abbiamo sottostimato la complessita nel abituarsi a scrivere in un nuovo linguaggio e con framework e pacchetti completamente nuovi 
+- una maggiore comunicazione nello sviluppo e organizzazione del progetto porterebbe a un tempo di implementazione minore.
+-COSA è ANDATO BENE 
