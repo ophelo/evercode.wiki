@@ -47,7 +47,7 @@ ID | NAME | USER STORY | HOW TO DEMO | IMPORTANCE | ESTIMATE
 17 | Richiedere Amicizia | Come utente registrato voglio poter chiedere l’amicizia ad altri utenti registrati |   | 20 |  
 18 | Accettare Amicizia | Come utente registrato voglio poter accettare/rifiutare le richieste di amicizia che mi arrivano |   | 21 |  
 19 | Eliminare Amicizia | Come utente registrato voglio eliminare dalla lista amici un utente |   | 22 |  
-20 | Eliminare Progetto | Come utente registrato voglio poter eliminare un progetto che ho creato |   | 19 |  
+20 | Eliminare Progetto | Come utente registrato voglio poter eliminare un progetto che ho creato |   | 19 |  4
 21 | Non Collaborare | Come utente registrato voglio poter decidere di non partecipare piu’ a un progetto collaborativo |   | 28 |  
 22 | Preview Progetti Amici | Come utente registrato voglio avere una sezione in cui visualizzare gli ultimi progetti pubblici dei miei amici |   | 25 |  
 23 | Salvare Progetto | Come utente registrato voglio poter salvare il progetto salvato |   | 6 |  5
@@ -55,7 +55,7 @@ ID | NAME | USER STORY | HOW TO DEMO | IMPORTANCE | ESTIMATE
 25 | Link Progetto | Come utente voglio poter avere un link per poter condividere i progetti |   | 23 |  
 26 | Stato Amici | Come utente registrato voglio vedere se i miei amici sono online oppure offline |   | 26 |  
 27 | Lista Amici | Come utente registrato voglio avere una sezione con una lista dei miei amici |   | 9 |  
-28 | Lista Progetti | Come utente registrato voglio avere una lista dei miei progetti |   | 8 |  
+28 | Lista Progetti | Come utente registrato voglio avere una lista dei miei progetti |   | 8 |  6
 
 </div>
 
