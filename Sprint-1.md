@@ -7,6 +7,8 @@ Queste feature costituiscono lo scheletro delle funzioni principali della web ap
 - Tra le principali problematiche che abbiamo rilevato c'è l'utilizzo di nuove tecnologie con cui dovremmo prendere familiarità. Inoltre abbiamo timore di non rimanere fedeli alla strategia di commit e branching per il primo sprint a causa di un basso livello di teamwork e poca familiarità con gli strumenti.
 - Il tempo stimato per ogni task è segnato nel  [[ Product Backlog | EverCode ]].
 - Le capacità del Team sono di diversi livelli, Davide ha già esperienza mentre Mattia e Edoardo non hanno mai usato Node. Nemmeno Andrea ha mai utilizzato node ma aveva conoscenze di base di React per il frontend.
+![image](https://user-images.githubusercontent.com/65454084/169908326-06af98e2-9566-4c14-8190-6a6fe2c1e1eb.png)
+
 ## Test Cases:
 Number | Description | Test case data | preconditions | Dependencies | Expected result | Actual result | Notes
 :--- | :---: | :---: | :---: | :---: | :---: | :---: | ---:
