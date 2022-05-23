@@ -1,5 +1,5 @@
 ## Goal:
-L'obbiettivo è quello di completare in ordine di importanza circa il 25% del product backlog. <br/>
+L'obbiettivo è quello di completare in ordine di importanza circa il 30% del product backlog. <br/>
 Queste feature costituiscono lo scheletro delle funzioni principali della web app e il risultato sarebbe un prodotto già shippabile.<br/>
 ## Sprint Planning:
 - Abbiamo deciso che ci concentremo sulle prime sette task in ordine di importanza  del product backlog, che costituiscono uno scheletro delle principali funzionalità del sito.
@@ -30,7 +30,9 @@ Durante lo sviluppo ci siamo accorti di alcune user stories che potrebbero migli
 - Come user voglio aggiungere flag di compilazione al mio progetto. 
 - Come user voglio poter creare multipli file all'interno di un progetto. 
 - Come user voglio poter modificare più file di uno stesso progetto.
-Inoltre abbiamo deciso di invertire la priorità di Lista Progetti (ID: 28 ) e Modifica Progetti (ID: 10 ) per la necessità della lista per poter accedere a un progetto già creato in presenza.
+Abbiamo anche deciso di invertire la priorità di Lista Progetti (ID: 28) e Modifica Progetti (ID: 10) per la necessità della lista per poter accedere a un progetto già creato in presenza.
+Inoltre abbiamo implementato anche la eliminazione di un progetto (ID: 20) anche se inizialmente nel product backlog era di priorità molto minore.
+
 ## Sprint Retrospective:
 Durante l'incontro ci siamo concentrati su quali aspetti del processo di produzione sono stati positivi o negativi:
 - Abbiamo fortemente sottostimato la velocità e complessita della integrazione di auth0 all'interno del progetto. 
