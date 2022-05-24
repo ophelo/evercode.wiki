@@ -7,7 +7,6 @@
 ## Links:  
 - **[GitHub](https://github.com/ophelo/evercode)** 
 - **[Apiary](https://app.apiary.io/evercode/editor)**
-- **[Heroku]()**
 
 ## Project Idea:
 EverCode è un sito per scrivere,compilare e condividere codice tra utenti.
