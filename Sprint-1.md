@@ -8,25 +8,22 @@ Queste feature costituiscono lo scheletro delle funzioni principali della web ap
 - Il tempo stimato per ogni task è segnato nel  [[ Product Backlog | EverCode ]].
 - Le capacità del Team sono di diversi livelli, Davide ha già esperienza mentre Mattia e Edoardo non hanno mai usato Node. Nemmeno Andrea ha mai utilizzato node ma aveva conoscenze di base di React per il frontend.
 
-![image](https://user-images.githubusercontent.com/65454084/169908326-06af98e2-9566-4c14-8190-6a6fe2c1e1eb.png)
-<br/>
+![image](https://user-images.githubusercontent.com/65454084/169957558-062a9320-1c76-4358-9520-2e8a76aea8b2.png)
+
 ## Test Cases:
 Number | Description | Test case data | preconditions | Dependencies | Expected result | Actual result | Notes
 :--- | :---: | :---: | :---: | :---: | :---: | :---: | ---:
-  |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |  
-
+ 1 | | | | | | |
+ 2 | | | | | | |
+ 3 | | | | | | |
+ 4 | | | | | | |
+ 5 | | | | | | |
 
 ## Sprint Review:
-Dopo questa prima fase di sviluppo siamo molto contenti della interfaccia grafica. nel secondo deliverable verrra modificata drasticamente.
-Inoltre il docker compose per la compilazione può essere ottimizzato ulteriolmente per velocizzare l'esperienza dello user e rendendola più scalabile.
-Siamo stati contenti della nostra scelta t usare Monaco-editor: qeusto aiuta fortemente il sito con dal punto di vista delle prestazioni, occupandosi del sintax highlighting e autocompletion.
-
+Dopo questa prima fase di sviluppo non siamo stati soddisfatti della interfaccia grafica. nel secondo deliverable verrra modificata drasticamente.
+Il backend funziona completamente, ed è stato testato con postman, ma l'integrazione con il frontend è incompleto.
+Inoltre il docker compose per la compilazione potrebbe essere ottimizzato ulteriolmente per velocizzare l'esperienza dello user e rendendola più scalabile.
+Siamo stati contenti della nostra scelta t usare Monaco-editor: questo aiuta fortemente il sito dal punto di vista delle prestazioni, occupandosi del sintax highlighting e autocompletion.
 
 ## Product Backlog Refinement:
 Durante lo sviluppo ci siamo accorti di alcune user stories che potrebbero migliorare l'esperienza dell'end user:
