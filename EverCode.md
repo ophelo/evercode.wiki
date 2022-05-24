@@ -28,34 +28,34 @@ Inoltre viene fatto utilizzo di branch a evenienza per lo sviluppo di feature sp
 
 ID | NAME | USER STORY | HOW TO DEMO | IMPORTANCE | ESTIMATE
 :--- | :---: | :---: | :---: | :---: | :---: |
-1 | Login | Come utente registrato voglio accedere al mio account |  | 4 | 8
+1 | Login | Come utente registrato voglio accedere al mio account | Dalla Homepage del sito premendo il pulsante accedi e inserirendo le proprie credenziali (oppure svolgendo l'accesso tramite google ) si potrà accedere alle funzionalità del proprio account | 4 | 8
 2 | Ricerca Utenti | come utente voglio cercare un altro utente |  | 11 |  
 3 | Visualizzazione utente | Come utente voglio visualizzare le informazioni relative al profilo scelto |   | 13 |  
 4 | Ricerca Progetto | Come utente voglio cercare dei progetti, in base a linguaggio, nome o autore |   | 10 |  
 5 | Visualizzazione progetto | Come utente voglio visualizzare le informazioni relative al progetto scelto |   | 12 |  
-6 | Scrittura codice | Come utente voglio scrivere codice su un progetto |   | 1 |  5
-7 | Registrazione utente | Come utente voglio creare un account con le mie informazioni per accedere a maggiori funzionalità |   | 3 | 7
+6 | Scrittura codice | Come utente voglio scrivere codice su un progetto | Dopo aver creato o aperto un proprio progetto si verrà spostati all'interno della schermata di modifica progetto, dove si può scrivere codice | 1 |  5
+7 | Registrazione utente | Come utente voglio creare un account con le mie informazioni per accedere a maggiori funzionalità | Dopo aver svolto l'accesso con google per la prima volta oppure dopo aver creato un account si può creare un account completando e inviando il form che viene presentato a schermo | 3 | 7
 8 | Modifica Profilo utente | come utente registrato voglio modificare le informazioni relative al mio profilo |   | 14 | 
-9 | Creazione progetto | Come utente voglio creare un progetto |   | 5 |  5
-10 | Modifica progetto | Come utente registrato voglio modificare le informazioni di un progetto personale |   | 7 |  3
-11 | Compilazione ed esecuzione del codice | Come utente voglio compilare e veder eseguire il codice presente in un progetto |   | 2 | 7
+9 | Creazione progetto | Come utente voglio creare un progetto | Tramite il pulsante "+" in cima alla barra laterale si potra creare un nuovo progetto e accedere alla schermata di scrittura codice  | 5 |  5
+10 | Modifica progetto | Come utente registrato voglio modificare le informazioni di un progetto personale | Dopo aver creato almeno un progetto si potrà accedere alla lista progetti e entrare nella finestra di modifica file cliccando sul nome del progetto che si desidera modificare | 7 |  3
+11 | Compilazione ed esecuzione del codice | Come utente voglio compilare e veder eseguire il codice presente in un progetto | Dopo aver creato o aperto un progetto premere sul pulsante play in alto a destra di fianco al nome progetto  | 2 | 7
 12 | Feed Preview progetti | Come utente registrato voglio avere nella mia homepage una lista di progetti consigliati ottenuta grazie ai miei gusti |   | 24 |  
 13 | Progetto collaborativo | Come utente registrato voglio avere accesso ad un progetto di amici e modificare le informazioni in collaborazione con altri utenti |   | 27 |  
-14 | Logout | Come utente registrato voglio sloggarmi dall’account ed eliminare le credenziali salvate sul browser |   | 15 |  
-15 | Reaction Progetti | Come utente registrato voglio poter mettere un “UP-VOTE” o ”DOWN-VOTE” ai progetti pubblici che visualizzo |   | 16 |  
+14 | Logout | Come utente registrato voglio sloggarmi dall’account ed eliminare le credenziali salvate sul browser | Dalla HomePage del sito, dopo la registrazione, premere sul pulsante logout  | 15 |  
+15 | Reaction Progetti | Come utente registrato voglio poter mettere un “UP-VOTE” o ”DOWN-VOTE” ai progetti pubblici che visualizzo |  | 16 | 
 16 | Commento Progetti | Come utente registrato voglio poter lasciare un commento ai progetti pubblici che visualizzo |   | 17 |  
 17 | Richiedere Amicizia | Come utente registrato voglio poter chiedere l’amicizia ad altri utenti registrati |   | 20 |  
 18 | Accettare Amicizia | Come utente registrato voglio poter accettare/rifiutare le richieste di amicizia che mi arrivano |   | 21 |  
 19 | Eliminare Amicizia | Come utente registrato voglio eliminare dalla lista amici un utente |   | 22 |  
-20 | Eliminare Progetto | Come utente registrato voglio poter eliminare un progetto che ho creato |   | 19 |  4
+20 | Eliminare Progetto | Come utente registrato voglio poter eliminare un progetto che ho creato | Nella Pagina di visualizzazione dei propri progetti premendo sul pulsante rosso cestino si potrà rimuovere un proprio progetto | 19 |  4
 21 | Non Collaborare | Come utente registrato voglio poter decidere di non partecipare piu’ a un progetto collaborativo |   | 28 |  
 22 | Preview Progetti Amici | Come utente registrato voglio avere una sezione in cui visualizzare gli ultimi progetti pubblici dei miei amici |   | 25 |  
-23 | Salvare Progetto | Come utente registrato voglio poter salvare il progetto salvato |   | 6 |  5
+23 | Salvare Progetto | Come utente registrato voglio poter salvare il progetto | Dalla pagina di modifica o creazione progetto premere sul pulsante di salvattaggio alla sinistra del  pulsante play | 6 |  5
 24 | Copia Progetto | Come utente registrato voglio poter copiare un progetto pubblico che sto visualizzando |   | 18 |  
 25 | Link Progetto | Come utente voglio poter avere un link per poter condividere i progetti |   | 23 |  
 26 | Stato Amici | Come utente registrato voglio vedere se i miei amici sono online oppure offline |   | 26 |  
 27 | Lista Amici | Come utente registrato voglio avere una sezione con una lista dei miei amici |   | 9 |  
-28 | Lista Progetti | Come utente registrato voglio avere una lista dei miei progetti |   | 8 |  6
+28 | Lista Progetti | Come utente registrato voglio avere una lista dei miei progetti | Dopo aver svolto il login premendo sul link "projects" all'interno della barra laterale si visualizzeranno tutti i propri progetti | 8 |  6
 
 </div>
 
