@@ -23,6 +23,9 @@ Number | Description | Test case data | preconditions | Dependencies | Expected 
 
 
 ## Sprint Review:
+Dopo questa prima fase di sviluppo siamo molto contenti della interfaccia grafica. nel secondo deliverable verrra modificata drasticamente.
+Inoltre il docker compose per la compilazione può essere ottimizzato ulteriolmente per velocizzare l'esperienza dello user e rendendola più scalabile.
+Siamo stati contenti della nostra scelta t usare Monaco-editor: qeusto aiuta fortemente il sito con dal punto di vista delle prestazioni, occupandosi del sintax highlighting e autocompletion.
 
 
 ## Product Backlog Refinement:
@@ -40,4 +43,3 @@ Durante l'incontro ci siamo concentrati su quali aspetti del processo di produzi
 - Abbiamo sottostimato la complessita nel abituarsi a scrivere in un nuovo linguaggio e con framework e pacchetti completamente nuovi.
 - Una maggiore comunicazione nello sviluppo e organizzazione del progetto porterebbe a un tempo di implementazione minore.
 - Il processo di autenticazione è veloce e sicuro.
-- Usare Monaco è stata un ottima scelta: aiuta fortemente il sito con dal punto di vista delle prestazioni, compreso per il sintax highlighting.
