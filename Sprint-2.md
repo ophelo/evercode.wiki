@@ -21,16 +21,15 @@ Abbiamo rilevati possibili problemi di comunicazione e di ritmo nello svolgiment
 [Test Cases](https://docs.google.com/spreadsheets/d/1rw3-F1MS5tezHJuSe-1PaIkNZPSjsp2LmFnvZnxRGRY/edit?usp=sharing])
 
 ## Sprint Review
-Le difficolta che abbiamo incontrato nella implementazione delle funzionalità è stata fortemente sottostimata. il nostro sito ha alcune funzionalità che richiedono molto lavoro anche dal punto di vista del frontend oltre che dal backend. Avremmo dovuto concentrarci sullo svolgere più test cases invece che perderci nelle collegamento con il frontend.  <br/>
+Le difficoltà che abbiamo incontrato nella implementazione delle funzionalità è stata fortemente sottostimata. il nostro sito ha alcune funzionalità che richiedono molto lavoro anche dal punto di vista del frontend oltre che dal backend. Avremmo dovuto concentrarci sullo svolgere più test cases invece che perderci nel collegamento con il frontend e varie funzionalità.  <br/>
 Il team di certo ha di nuovo sopravvalutato la quantita di lavoro da svolgere in un breve periodo di tempo.  <br/>
 Siamo stati contenti delle feature che siamo riusciti a portare in questo sprint ma il progetto era decisamente di dimensioni troppo grandi per essere sviluppato solo in un mese.
 
 ## Product Backlog refinement
 
 Sfortunatamente per assenza di tempo non siamo stati costretti a tagliare alcune user story, soprattuto dal lato frontend:
-- Visualizzazione utente
-- Modifica profilo utente
-- Feed homepage 
+- Feed Trending  
+- Feed following  
 
 
 ## Conclusioni:
