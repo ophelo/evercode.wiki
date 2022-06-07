@@ -3,7 +3,8 @@ Gli obbiettivi del secondo sprint sono stati più inerenti alla parte social del
 - Lista Amici e wall amicizie 
 - Progetto Collaborativo
 - Ricerca Utenti e Progetto
-- Commentare e visualizzare un progetto 
+- Commentare e visualizzare un progetto
+- Reaction ai Progetti
 
 ## Sprint Planning 
 Sprint duration: 24/05/2022 - 07/06/2022
