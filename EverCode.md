@@ -1,5 +1,5 @@
 ## Partecipanti:
-- **Andrea Mangrella** 208932 mangrella.andrea@gmail.com  [KATIVENOG](https://github.com/kativenOG)
+- **Andrea Mangrella** 208932 mangrella.andrea@gmail.com  [KATIVENOG](https://github.com/kativenOG) e [andreaMangrella](https://github.com/andreaMangrella)
 - **Davide Frageri** 217523 davide.frageri@studenti.unitn.it [davifrag](https://github.com/daviFrag)
 - **Edoardo Cisco** 213906 ciscoedoardo@gmail.com [EdoardoCisco](https://github.com/EdoardoCisco)
 - **Mattia Dalla Costa** 209554 mattia.dallacosta@studenti.unitn.it [MattiaDallaCosta](https://github.com/MattiaDallaCosta)
