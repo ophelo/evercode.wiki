@@ -14,6 +14,7 @@ L'obbiettivo di questo sprint era implementare maggior parte delle funzionalità
 
 ## Test Cases 
 
+
 ## Sprint Review
 La difficolta che abbiamo avuto nella implementazione delle funzionalità è stata fortemente sottostimata. il nostro sito ha alcune funzionalità che richiedono molto lavoro anche dal punto di vista del frontend oltre che dal backend. Avremmo dovuto concentrarci sullo svolgere più test cases invece che perderci nelle collegamento con il frontend.  <br/>
 Il team di certo ha di nuovo sopravvalutato la quantita di lavoro da svolgere in un breve periodo di tempo.  <br/>
@@ -21,7 +22,13 @@ Siamo stati contenti delle feature che siamo riusciti a portare in questo sprint
 
 ## Product Backlog refinement
 buttata via metà roba.
+Sfortunatamente per assenza di tempo non siamo stati in grado di completare alcune user story, soprattuto dal lato frontend:
+- Visualizzazione utente
+- Modifica profilo utente
+- 
+
 
 ## Conclusioni
+
 
 Abbiamo fallito.
