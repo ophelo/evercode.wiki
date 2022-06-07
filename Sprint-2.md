@@ -30,6 +30,8 @@ Sfortunatamente per assenza di tempo non siamo stati costretti a tagliare alcune
 - Feed amici
 - Coding in parallelo
 
+## Diagramma infrastruttura deploy finale:
+![image](https://user-images.githubusercontent.com/65454084/172500567-962cd7d5-cb0b-47f0-97fa-a406e834fca6.png)
 
 ## Conclusioni:
 Abbiamo definitivamente sottovalutato il carico di lavoro e testing che ci eravamo prefissati all'inizio del progetto. Siamo definitivamente contenti del lavoro che è stato svolto ma non della organizzazione del gruppo e della grande confusione che ci ha dato usare così tante nuove tecnologie.
