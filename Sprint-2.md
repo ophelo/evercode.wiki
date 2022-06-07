@@ -26,7 +26,9 @@ Siamo stati contenti delle feature che siamo riusciti a portare in questo sprint
 
 Sfortunatamente per assenza di tempo non siamo stati costretti a tagliare alcune user story, soprattuto dal lato frontend:
 
-- Feed homepage
+- Feed personale
+- Feed amici
+- Coding in parallelo
 
 
 ## Conclusioni:
